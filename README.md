@@ -1,7 +1,11 @@
 # Kebun Empat Musim
 
+[![make.fun · best-farming-game-20261210-0800](https://make.fun/badge/best-farming-game-20261210-0800.svg)](https://make.fun/bounty/best-farming-game-20261210-0800?utm_source=github&utm_medium=readme&utm_campaign=best-farming-game-20261210-0800)
+[![rank](https://make.fun/badge/best-farming-game-20261210-0800/slowwilly20/best-farming-game-01/rank.svg)](https://make.fun/bounty/best-farming-game-20261210-0800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-farming-game-20261210-0800)
+[![reward](https://make.fun/badge/best-farming-game-20261210-0800/slowwilly20/best-farming-game-01/reward.svg)](https://make.fun/bounty/best-farming-game-20261210-0800?utm_source=github&utm_medium=readme&utm_campaign=best-farming-game-20261210-0800)
+
 Game berkebun 2D orisinal untuk bounty make.fun **"Make the best farming game"**
-(`best-farming-game-20261210-0800`). Jalan sepenuhnya offline di browser desktop,
+([best-farming-game-20261210-0800](https://make.fun/bounty/best-farming-game-20261210-0800)). Jalan sepenuhnya offline di browser desktop,
 tanpa jaringan, tanpa build step.
 
 ## Cara main
